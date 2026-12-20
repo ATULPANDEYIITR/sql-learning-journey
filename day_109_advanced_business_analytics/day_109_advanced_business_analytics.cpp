@@ -8,6 +8,7 @@
 #include <algorithm>
 #include <cmath>
 #include <iomanip>
+#include <functional>
 #include <iostream>
 #include <map>
 #include <set>
